@@ -1121,7 +1121,7 @@
     "summary": "Accumulate an SSA value into a reduction variable",
     "description": "Accumulates a scalar SSA value into a pointer-like reduction variable.\n\n    Example:\n    ```mlir\n    %private = memref.alloca() {acc.par_dims = #acc<par_dims[thread_x]>} : memref<i32>\n    memref.store %c0, %private[] : memref<i32>\n    %partial = scf.parallel (%iv) = (%c0) to (%cN) step (%c1) init (%c0) -> i32 {\n      %v = memref.load %data[%iv] : memref<Nxi32>\n      scf.reduce(%v : i32) {\n      ^bb0(%lhs: i32, %rhs: i32):\n        %sum = arith.addi %lhs, %rhs : i32\n        scf.reduce.return %sum : i32\n      }\n    } {acc.par_dims = #acc<par_dims[thread_x]>}\n    acc.reduction_accumulate %partial to %private <add>\n        par_dims(#acc<par_dims[thread_x]>) : i32 -> memref<i32>\n    acc.reduction_combine %private into %shared <add>\n        par_dims(#acc<par_dims[thread_x]>) : memref<i32>\n    ```",
     "operands": [
-      { "name": "value", "type": "AnyTypeOf<[AnyInteger, AnyFloat, AnyComplex]>" },
+      { "name": "value", "type": "AnyTypeOf<[AnyInteger, AnyFloat, AnyComplex, OpenACC_ReducibleTypeInterface]>" },
       { "name": "memref", "type": "OpenACC_PointerLikeType" }
     ],
     "attributes": [
@@ -6476,7 +6476,7 @@
   {
     "name": "bufferization.dealloc",
     "summary": "deallocates the given memrefs if no alias is retained",
-    "description": "This operation deallocates each of the given memrefs if there is no alias\n    to that memref in the list of retained memrefs and the corresponding\n    condition value is set. This condition can be used to indicate and pass on\n    ownership of memref values (or in other words, the responsibility of\n    deallocating that memref). If two memrefs alias each other, only one will be\n    deallocated to avoid double free situations.\n\n    The number of variadic `memref` operands (the memrefs to be deallocated)\n    must equal the number of variadic `condition` operands and correspond to\n    each other element-wise.\n\n    The `memref` operands must be the originally allocated memrefs, however, the\n    `retained` memref operands may be arbitrary memrefs.\n\n    The operands may be of any type that implements `BufferLikeType`. The\n    lowering of this operation to the `memref` dialect supports only memrefs\n    and does not lower a dealloc with an operand of any other type.\n\n    This operation returns a variadic number of `updatedConditions` operands,\n    one updated condition per retained memref. An updated condition indicates\n    the ownership of the respective retained memref. It is computed as the\n    disjunction of all `conditions` operands where the corresponding to\n    `memrefs` operand aliases with the retained memref. If the retained memref\n    has no aliases among `memrefs`, the resulting updated condition is 'false'.\n    This is because all memrefs that need to be deallocated within one basic\n    block should be added to the same `bufferization.dealloc` operation at the\n    end of the block; if no aliasing memref is present, then it does not have to\n    be deallocated and thus we don't need to claim ownership. If the memrefs to\n    be deallocated are split over multiple dealloc operations (e.g., to avoid\n    aliasing checks at runtime between the `memref` operands), then the results\n    have to be manually combined using an `arith.ori` operation and all of them\n    still require the same list of `retained` memref operands unless the\n    (potentially empty) set of aliasing memrefs can be determined statically. In\n    that case, the `updatedCondition` operand can be replaced accordingly (e.g.,\n    by a canonicalizer).\n\n    Example:\n    ```mlir\n    %0:3 = bufferization.dealloc (%a0, %a1 : memref<2xf32>, memref<4xi32>)\n      if (%cond0, %cond1) retain (%r0, %r1, %r2 : memref<?xf32>, memref<f64>,\n      memref<2xi32>)\n    ```\n    Deallocation will be called on `%a0` if `%cond0` is 'true' and neither\n    `%r0`, `%r1`, or `%r2` are aliases of `%a0`. `%a1` will be deallocated when\n    `%cond1` is set to 'true' and none of `%r0`, `%r1`, `%r2`, and `%a0` are\n    aliases.\n\n    Note that this can be an expensive operation if there are many operands that\n    cannot be optimized away. The runtime cost of this operation (assuming that\n    nothing is optimized away) is `O(|memrefs|^2+|memrefs|*|retained|)`. The\n    cost in terms of memory space is `O(|memrefs|+|retained|)`. As a result, it\n    is recommended to place it carefully in the IR such that most operands can\n    be optimized away by running the `buffer-deallocation-simplification` pass.",
+    "description": "This operation deallocates each of the given memrefs if there is no alias\n    to that memref in the list of retained memrefs and the corresponding\n    condition value is set. This condition can be used to indicate and pass on\n    ownership of memref values (or in other words, the responsibility of\n    deallocating that memref). If two memrefs alias each other, only one will be\n    deallocated to avoid double free situations.\n\n    The number of variadic `memref` operands (the memrefs to be deallocated)\n    must equal the number of variadic `condition` operands and correspond to\n    each other element-wise.\n\n    The `memref` operands must be the originally allocated memrefs, however, the\n    `retained` memref operands may be arbitrary memrefs.\n\n    The operands may be of any type that implements `BufferLikeType`. The\n    lowering of this operation builds each operand's deallocation with the\n    `AllocationOpInterface` of an allocation operation and each operand's\n    allocation id with the operand's `BufferLikeType`.\n\n    This operation returns a variadic number of `updatedConditions` operands,\n    one updated condition per retained memref. An updated condition indicates\n    the ownership of the respective retained memref. It is computed as the\n    disjunction of all `conditions` operands where the corresponding to\n    `memrefs` operand aliases with the retained memref. If the retained memref\n    has no aliases among `memrefs`, the resulting updated condition is 'false'.\n    This is because all memrefs that need to be deallocated within one basic\n    block should be added to the same `bufferization.dealloc` operation at the\n    end of the block; if no aliasing memref is present, then it does not have to\n    be deallocated and thus we don't need to claim ownership. If the memrefs to\n    be deallocated are split over multiple dealloc operations (e.g., to avoid\n    aliasing checks at runtime between the `memref` operands), then the results\n    have to be manually combined using an `arith.ori` operation and all of them\n    still require the same list of `retained` memref operands unless the\n    (potentially empty) set of aliasing memrefs can be determined statically. In\n    that case, the `updatedCondition` operand can be replaced accordingly (e.g.,\n    by a canonicalizer).\n\n    Example:\n    ```mlir\n    %0:3 = bufferization.dealloc (%a0, %a1 : memref<2xf32>, memref<4xi32>)\n      if (%cond0, %cond1) retain (%r0, %r1, %r2 : memref<?xf32>, memref<f64>,\n      memref<2xi32>)\n    ```\n    Deallocation will be called on `%a0` if `%cond0` is 'true' and neither\n    `%r0`, `%r1`, or `%r2` are aliases of `%a0`. `%a1` will be deallocated when\n    `%cond1` is set to 'true' and none of `%r0`, `%r1`, `%r2`, and `%a0` are\n    aliases.\n\n    Note that this can be an expensive operation if there are many operands that\n    cannot be optimized away. The runtime cost of this operation (assuming that\n    nothing is optimized away) is `O(|memrefs|^2+|memrefs|*|retained|)`. The\n    cost in terms of memory space is `O(|memrefs|+|retained|)`. As a result, it\n    is recommended to place it carefully in the IR such that most operands can\n    be optimized away by running the `buffer-deallocation-simplification` pass.",
     "operands": [
       { "name": "memrefs", "type": "Variadic<Bufferization_BufferLikeTypeInterface>" },
       { "name": "conditions", "type": "Variadic<I1>" },
@@ -23445,7 +23445,8 @@
       { "name": "uwtable_kind", "type": "OptionalAttr<UWTableKindAttr>" },
       { "name": "use_sample_profile", "type": "OptionalAttr<BoolAttr>" },
       { "name": "disable_tail_calls", "type": "OptionalAttr<BoolAttr>" },
-      { "name": "sample_profile_suffix_elision_policy", "type": "OptionalAttr<StrAttr>" }
+      { "name": "sample_profile_suffix_elision_policy", "type": "OptionalAttr<StrAttr>" },
+      { "name": "partition", "type": "OptionalAttr<StrAttr>" }
     ],
     "regions": [
       { "name": "body", "type": "AnyRegion" }
@@ -27221,6 +27222,10 @@
       { "name": "res_attrs", "type": "OptionalAttr<TypedArrayAttrBase<DictionaryAttr>>" },
       { "name": "branch_weights", "type": "OptionalAttr<DenseI32ArrayAttr>" },
       { "name": "CConv", "type": "DefaultValuedAttr<CConv, CConv::C>" },
+      { "name": "memory_effects", "type": "OptionalAttr<LLVM_MemoryEffectsAttr>" },
+      { "name": "no_unwind", "type": "UnitAttr" },
+      { "name": "will_return", "type": "UnitAttr" },
+      { "name": "noreturn", "type": "UnitAttr" },
       { "name": "default_func_attrs", "type": "OptionalAttr<DictionaryAttr>" },
       { "name": "uniform_work_group_size", "type": "UnitAttr" },
       { "name": "strictfp", "type": "UnitAttr" },
@@ -27368,7 +27373,8 @@
       { "name": "dbg_exprs", "type": "OptionalAttr<TypedArrayAttrBase<LLVM_DIGlobalVariableExpressionAttr>>" },
       { "name": "visibility_", "type": "DefaultValuedAttr<Visibility{hidden|protected}, mlir::LLVM::Visibility::Default>" },
       { "name": "target_specific_attrs", "type": "OptionalAttr<ArrayAttr>" },
-      { "name": "sym_visibility", "type": "OptionalAttr<StrAttr>" }
+      { "name": "sym_visibility", "type": "OptionalAttr<StrAttr>" },
+      { "name": "partition", "type": "OptionalAttr<StrAttr>" }
     ],
     "regions": [
       { "name": "initializer", "type": "AnyRegion" }
@@ -35657,6 +35663,26 @@
       { "name": "res", "type": "I32" }
     ],
     "assemblyFormat": "attr-dict `:` type($res)"
+  },
+  {
+    "name": "nvvm.read.ptx.sreg.locality.domain.id",
+    "results": [
+      { "name": "res", "type": "I32" }
+    ],
+    "attributes": [
+      { "name": "range", "type": "OptionalAttr<LLVM_ConstantRangeAttr>" }
+    ],
+    "assemblyFormat": "(`range` $range^)? attr-dict `:` type($res)"
+  },
+  {
+    "name": "nvvm.read.ptx.sreg.locality.domain.supplemental.sm",
+    "results": [
+      { "name": "res", "type": "I32" }
+    ],
+    "attributes": [
+      { "name": "range", "type": "OptionalAttr<LLVM_ConstantRangeAttr>" }
+    ],
+    "assemblyFormat": "(`range` $range^)? attr-dict `:` type($res)"
   },
   {
     "name": "nvvm.read.ptx.sreg.nclusterid.x",
@@ -45573,6 +45599,15 @@
     "assemblyFormat": "attr-dict $srcA `,` $srcB `->` $old `[` $byteSel `]` `:` type($res)"
   },
   {
+    "name": "rocdl.dispatch.index",
+    "summary": "Read the hardware dispatch index",
+    "description": "Get the dispatch index of the current execution, which is a hardware-provided\n    value used for certain low-level operations.\n\n    Example:\n    ```mlir\n    %dispatch.index = rocdl.dispatch.index : i32\n    ```\n\n    This operation is only available on GPUs with architected SGPRs (gfx12+).",
+    "results": [
+      { "name": "res", "type": "I32" }
+    ],
+    "assemblyFormat": "attr-dict `:` type($res)"
+  },
+  {
     "name": "rocdl.dot4.f32.bf8.bf8",
     "description": "Packed intra-lane dot-product with no clamp control.\n    Computes `res = sum_i a[i]*b[i] + c`. Covers the full-f16/bf16\n    accumulator forms (`fdot2.f16.f16`, `fdot2.bf16.bf16`) and the\n    FP8/BF8 `dot4.f32.*` variants, whose hardware instructions have no\n    CLAMP bit in their modifier word.\n\n    Example:\n    ```mlir\n    %r = rocdl.dot4.f32.bf8.bf8%a, %b, %c : (i32,i32,f32) ->f32```",
     "operands": [
@@ -53930,6 +53965,41 @@
     "hasCustomAssemblyFormat": true
   },
   {
+    "name": "spirv.CL.fract",
+    "summary": "Compute the fractional part of x.",
+    "description": "Result is fmin(x - floor(x), 0x1.fffffep-1f) and floor(x) is written to\n    the memory that ptr points to.\n\n    The operand x must be a scalar or vector whose component type is\n    floating-point.\n\n    The ptr operand must be a pointer to a value of the same type as x, in\n    the CrossWorkgroup, Workgroup, Function, or Generic storage class.\n\n    Result Type must be the same type as the type of x. Results are computed\n    per component.\n\n    #### Example:\n\n    ```mlir\n    %fract = spirv.CL.fract %x, %ptr : f32, !spirv.ptr<f32, Function> -> f32\n    %fract = spirv.CL.fract %x, %ptr : vector<3xf32>,\n               !spirv.ptr<vector<3xf32>, Function> -> vector<3xf32>\n    ```",
+    "operands": [
+      { "name": "x", "type": "SPIRV_ScalarOrVectorOf<SPIRV_Float>" },
+      { "name": "ptr", "type": "SPIRV_AnyPtr" }
+    ],
+    "results": [
+      { "name": "result", "type": "SPIRV_ScalarOrVectorOf<SPIRV_Float>" }
+    ],
+    "traits": [
+      { "type": "AllTypesMatch<['x', 'result']>" },
+      { "type": "TypesMatchWith<'ptr', 'x', '[object Object],[object Object]'>" }
+    ],
+    "assemblyFormat": "attr-dict $x `,` $ptr `:` type($x) `,` type($ptr) `->` type($result)",
+    "hasCustomAssemblyFormat": true
+  },
+  {
+    "name": "spirv.CL.frexp",
+    "summary": "Extract the mantissa and exponent from x.",
+    "description": "The mantissa is the return value and the exponent is written to the\n    memory that exp points to.\n\n    The operand x must be a scalar or vector whose component type is\n    floating-point.\n\n    The exp operand must be a pointer to a 32-bit integer scalar or vector\n    with the same number of components as x, in the CrossWorkgroup,\n    Workgroup, Function, or Generic storage class.\n\n    Result Type must be the same type as the type of x. Results are computed\n    per component.\n\n    #### Example:\n\n    ```mlir\n    %mant = spirv.CL.frexp %x, %exp : f32, !spirv.ptr<i32, Function> -> f32\n    %mant = spirv.CL.frexp %x, %exp : vector<3xf32>,\n              !spirv.ptr<vector<3xi32>, Function> -> vector<3xf32>\n    ```",
+    "operands": [
+      { "name": "x", "type": "SPIRV_ScalarOrVectorOf<SPIRV_Float>" },
+      { "name": "exp", "type": "SPIRV_AnyPtr" }
+    ],
+    "results": [
+      { "name": "result", "type": "SPIRV_ScalarOrVectorOf<SPIRV_Float>" }
+    ],
+    "traits": [
+      { "type": "AllTypesMatch<['x', 'result']>" }
+    ],
+    "assemblyFormat": "attr-dict $x `,` $exp `:` type($x) `,` type($exp) `->` type($result)",
+    "hasCustomAssemblyFormat": true
+  },
+  {
     "name": "spirv.CL.hypot",
     "summary": "Compute the square root of x^2 + y^2.",
     "description": "Result Type, x and y must be floating-point or vector(2,3,4,8,16) of\n    floating-point values.\n\n    All of the operands, including the Result Type operand, must be of the\n    same type.\n\n    #### Example:\n\n    ```mlir\n    %2 = spirv.CL.hypot %0, %1 : f32\n    %3 = spirv.CL.hypot %0, %1 : vector<3xf16>\n    ```",
@@ -54580,7 +54650,7 @@
     "summary": "Convert value numerically from floating point to signed integer, with\n    round toward 0.0.",
     "description": "Result Type must be a scalar or vector of integer type.\n\n    Float Value must be a scalar or vector of floating-point type.  It must\n    have the same number of components as Result Type.\n\n    Results are computed per component.\n\n    #### Example:\n\n    ```mlir\n    %1 = spirv.ConvertFToS %0 : f32 to i32\n    %3 = spirv.ConvertFToS %2 : vector<3xf32> to vector<3xi32>\n    ```",
     "operands": [
-      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "results": [
       { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_Integer>" }
@@ -54593,7 +54663,7 @@
     "summary": "Convert value numerically from floating point to unsigned integer, with\n    round toward 0.0.",
     "description": "Result Type must be a scalar or vector of integer type, whose Signedness\n    operand is 0.\n\n    Float Value must be a scalar or vector of floating-point type.  It must\n    have the same number of components as Result Type.\n\n    Results are computed per component.\n\n    #### Example:\n\n    ```mlir\n    %1 = spirv.ConvertFToU %0 : f32 to i32\n    %3 = spirv.ConvertFToU %2 : vector<3xf32> to vector<3xi32>\n    ```",
     "operands": [
-      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "results": [
       { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_Integer>" }
@@ -54622,7 +54692,7 @@
       { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_Integer>" }
     ],
     "results": [
-      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "assemblyFormat": "$operand attr-dict `:` type($operand) `to` type($result)",
     "hasCustomAssemblyFormat": true
@@ -54635,7 +54705,7 @@
       { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_Integer>" }
     ],
     "results": [
-      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "assemblyFormat": "$operand attr-dict `:` type($operand) `to` type($result)",
     "hasCustomAssemblyFormat": true
@@ -54865,10 +54935,10 @@
     "summary": "Convert value numerically from one floating-point width to another\n    width.",
     "description": "Result Type must be a scalar or vector of floating-point type.\n\n    Float Value must be a scalar or vector of floating-point type.  It must\n    have the same number of components as Result Type.  The component type\n    must not equal the component type in Result Type.\n\n    Results are computed per component.\n\n    #### Example:\n\n    ```mlir\n    %1 = spirv.FConvert %0 : f32 to f64\n    %3 = spirv.FConvert %2 : vector<3xf32> to vector<3xf64>\n    ```",
     "operands": [
-      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "operand", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "results": [
-      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_AnyFloat>" }
+      { "name": "result", "type": "SPIRV_ScalarOrVectorOrCoopMatrixOf<SPIRV_FloatEncoded>" }
     ],
     "assemblyFormat": "$operand attr-dict `:` type($operand) `to` type($result)",
     "hasCustomAssemblyFormat": true
@@ -58131,6 +58201,23 @@
       { "name": "result", "type": "SPIRV_AnyPtr" }
     ],
     "assemblyFormat": "$pointer attr-dict `:` type($pointer) `to` type($result)",
+    "hasCustomAssemblyFormat": true
+  },
+  {
+    "name": "spirv.PtrDiff",
+    "summary": "Element-number subtraction: The number of elements to add to Operand 2\n    to get to Operand 1.",
+    "description": "Result Type must be an integer type scalar. It is computed as a signed\n    value, as negative differences are allowed, independently of the signed\n    bit in the type. The result equals the low-order N bits of the correct\n    result R, where R is computed with enough precision to avoid overflow\n    and underflow and Result Type has a bitwidth of N bits.\n\n    The units of Result Type are a count of elements. I.e., the same value\n    you would use as the Element operand to OpPtrAccessChain.\n\n    The types of Operand 1 and Operand 2 must be OpTypePointer of exactly\n    the same type, and point to a type that can be aggregated into an array.\n    For an array of length L, Operand 1 and Operand 2 can point to any\n    element in the range [0, L], where element L is outside the array but\n    has a representative address computed with the same stride as elements\n    in the array. Additionally, Operand 1 must be a valid Base operand of\n    OpPtrAccessChain. Behavior is undefined if Operand 1 and Operand 2 are\n    not pointers to element numbers in [0, L] in the same array.\n\n    <!-- End of AutoGen section -->\n\n    #### Example:\n\n    ```mlir\n    %0 = spirv.PtrDiff %arg0, %arg1 : !spirv.ptr<f32, CrossWorkgroup> -> i64\n    ```",
+    "operands": [
+      { "name": "operand1", "type": "SPIRV_AnyPtr" },
+      { "name": "operand2", "type": "SPIRV_AnyPtr" }
+    ],
+    "results": [
+      { "name": "result", "type": "SPIRV_Integer" }
+    ],
+    "traits": [
+      { "type": "AllTypesMatch<['operand1', 'operand2']>" }
+    ],
+    "assemblyFormat": "$operand1 `,` $operand2 `:` type($operand1) `->` type($result) attr-dict",
     "hasCustomAssemblyFormat": true
   },
   {
@@ -66024,9 +66111,9 @@
   },
   {
     "name": "test.dealloc_buffer",
-    "summary": "Frees a buffer of `test.alloc_buffer`",
+    "summary": "Frees a buffer of a test allocation operation",
     "operands": [
-      { "name": "memref", "type": "AnyMemRef" }
+      { "name": "memref", "type": "Bufferization_BufferLikeTypeInterface" }
     ],
     "assemblyFormat": "$memref attr-dict `:` type($memref)"
   },
@@ -114064,6 +114151,11 @@
     "assemblyFormat": "attr-dict"
   },
   {
+    "name": "transform.apply_patterns.vector.remove_masks_from_compute_ops",
+    "description": "Apply patterns to remove masks from compute/arithmetic Ops, e.g.\n    `vector.contract`.\n    This operation is intended to be used when targeting ISA (or extensions)\n    for which arithmetic operations (e.g. FMLA) are mask-free. In those cases\n    one would normally rely on memory operations (e.g. read/write) to be\n    masked. Callers must ensure that executing previously masked-off lanes\n    preserves observable results.",
+    "assemblyFormat": "attr-dict"
+  },
+  {
     "name": "transform.apply_patterns.vector.reorder_and_expand_multi_reduction_dims",
     "description": "Indicates that vector multi_reduction-like operations should be\n    transformed such that all reduction dimensions become innermost or\n    outermost, and 1-D reductions are lifted to 2-D.\n\n    This populates the patterns from\n    `populateVectorMultiReductionReorderAndExpandPatterns`, i.e.:\n    * `InnerOuterDimReductionConversion`\n    * `OneDimMultiReductionToTwoDim`",
     "attributes": [
@@ -119735,6 +119827,23 @@
     "assemblyFormat": "($values^)? attr-dict (`:` type($values)^)?"
   },
   {
+    "name": "tti.dot_i16",
+    "summary": "wrapping signed i16 dot with an i32 accumulator",
+    "description": "Multiplies signed i16 elements and accumulates modulo 2^32. Operands use\n    the K-width of an i8 MMAv2 dot so both bytes stay in the same thread.\n    The lowering reconstructs one accumulator fragment at a time.",
+    "operands": [
+      { "name": "a", "type": "RankedTensorOf<[I16]>" },
+      { "name": "b", "type": "RankedTensorOf<[I16]>" },
+      { "name": "c", "type": "RankedTensorOf<[I32]>" }
+    ],
+    "results": [
+      { "name": "d", "type": "RankedTensorOf<[I32]>" }
+    ],
+    "traits": [
+      { "type": "TypesMatchWith<'d', 'c', '$_self'>" }
+    ],
+    "assemblyFormat": "$a `,` $b `,` $c attr-dict `:` type($a) `*` type($b) `->` type($d)"
+  },
+  {
     "name": "tti.dot_i8",
     "summary": "non-saturating NVIDIA MMAv2 i8 dot",
     "description": "Performs a wrapping i8 matrix multiplication into an i32 accumulator using\n    NVIDIA MMAv2. The A and B operands have independent signedness.",
@@ -120179,6 +120288,19 @@
       { "name": "axis", "type": "I32Attr" }
     ],
     "assemblyFormat": "$src `[` $indices `]` `offsets` `=` `[` $offsets `]`\n    attr-dict `:` qualified(type($src)) `,` type($indices) `->` type($result)"
+  },
+  {
+    "name": "tti.experimental_local_load_tile",
+    "summary": "Load an aligned tile from shared memory",
+    "description": "Load the tile at the given tile indices. In dimension d, result coordinate\n    i reads source coordinate tiles[d] * resultShape[d] + i. The caller must\n    supply in-bounds tile indices. Private to MMA instrumentation.",
+    "operands": [
+      { "name": "src", "type": "TTG_MemDescType" },
+      { "name": "tiles", "type": "Variadic<I32>" }
+    ],
+    "results": [
+      { "name": "result", "type": "TT_Tensor" }
+    ],
+    "assemblyFormat": "$src `[` $tiles `]` attr-dict `:` qualified(type($src)) `->` type($result)"
   },
   {
     "name": "tti.experimental_lock_acquire",
@@ -142452,7 +142574,7 @@
   {
     "name": "xtile.entry_func",
     "summary": "My custom entry function operation",
-    "description": "This operation defines a custom entry function that is the starting\n    point for execution. It has a single-block region, takes a\n    variadic list of memrefs and exactly one tile id index arguments,\n    it has no return values.\n\n    Multi-GPU collective kernels can also take peer scratch buffers, a peer\n    signal buffer, and this device's rank right before `tile_id`:\n      `(io_buffers..., scratch_buffers..., signal_buffer, rank, tile_id)`\n    For example, on 2 GPUs with 1 input, 1 output, and 1 scratch table:\n      `(%in: memref<8xf32>, %out: memref<8xf32>, %scratch: memref<2xi64>, %signal: memref<2xi64>, %rank: index, %tile_id: index)`\n    Here `%scratch` and `%signal` are `memref<2xi64>` tables holding one\n    64-bit device address per GPU. `signal_buffer` and `rank` always come\n    together, and `scratch_buffers` are only allowed when both are present.",
+    "description": "This operation defines a custom entry function that is the starting\n    point for execution. It has a single-block region, takes a\n    variadic list of memrefs and exactly one tile id index arguments,\n    it has no return values.\n\n    Multi-GPU collective kernels can also take peer scratch buffers, a peer\n    signal buffer, and this device's rank right before `tile_id`:\n      `(io_buffers..., scratch_buffers..., signal_buffer, rank, tile_id)`\n    For example, on 2 GPUs with 1 input, 1 output, and 1 scratch table:\n      `(%in: memref<8xf32>, %out: memref<8xf32>, %scratch: memref<2xi64>, %signal: memref<2xi64>, %rank: index, %tile_id: index)`\n    Here `%signal` holds 2 GPU addresses (`memref<2xi64>`); `%scratch` holds\n    2 or `k * 2` entries (flat tables). `signal_buffer` and `rank` always come\n    together, and `scratch_buffers` are only allowed when both are present.",
     "attributes": [
       { "name": "sym_name", "type": "SymbolNameAttr" },
       { "name": "function_type", "type": "TypeAttrOf<FunctionType>" },
@@ -142506,7 +142628,7 @@
   {
     "name": "xtile.kernel_epoch",
     "summary": "Returns the launch epoch of this program (starts at 1).",
-    "description": "Reads this program's local epoch counter, advances it for the next launch,\n    and returns the first signal value for this launch (`counter + 1`).\n\n    The counter lives in a dedicated tail slot of this rank's signal buffer at\n    `signal_buffers[rank][num_blocks * world_size + pid]`, after the\n    `num_blocks * world_size` barrier slots, so peer GPU barriers never\n    overwrite it. Each launch sees larger values starting from 1.\n\n    Emitted once in the kernel prologue, so it must sit directly in the\n    entry function and use that function's signal buffer, rank, and pid.\n\n    It loads a pointer from `signal_buffers` and reads/updates the counter it\n    points to, so both read and write effects are put on the op rather than\n    on the operand.\n\n    Example (2 GPUs):\n\n    ```mlir\n    %epoch = xtile.kernel_epoch %signal, %rank, %pid : memref<2xi64>\n    ```",
+    "description": "Returns the launch number: 1 on the first launch, 2 on the second, and so on.\n\n    Example with read_barrier_slot and 2 barriers:\n      launch 1: the barriers write 1 * 2 + 0 = 2, then 1 * 2 + 1 = 3, into this\n                block's slot\n      launch 2: reads 3, so epoch = 3 / 2 + 1 = 2\n\n    - With read_barrier_slot: read back the last value the barriers wrote to\n      this block's own slot, divide by the number of barriers, and add 1.\n      - Only set it when no other GPU writes this GPU's slot. Consumer-symmetric\n        barriers break this (see triton_xla.block_barrier).\n    - Without it: each block keeps its own counter after the barrier slots, at\n      signal_buffers[rank][num_blocks * world_size + pid], and adds 1 to it.\n    - Emitted once, at the start of the entry function.\n    - Reads and writes memory, so the op itself (not its operands) carries the\n      memory effects.\n\n    Examples (2 GPUs):\n\n    ```mlir\n    %e = xtile.kernel_epoch %signal, %rank, %pid <read_barrier_slot> : memref<2xi64>  // read slot\n    %e = xtile.kernel_epoch %signal, %rank, %pid : memref<2xi64>                      // tail counter\n    ```",
     "operands": [
       { "name": "signal_buffers", "type": "MemRefRankOf<[I64], [1]>" },
       { "name": "rank", "type": "Index" },
@@ -142515,7 +142637,10 @@
     "results": [
       { "name": "epoch", "type": "Index" }
     ],
-    "assemblyFormat": "$signal_buffers `,` $rank `,` $pid attr-dict `:` type($signal_buffers)"
+    "attributes": [
+      { "name": "read_barrier_slot", "type": "UnitAttr" }
+    ],
+    "assemblyFormat": "$signal_buffers `,` $rank `,` $pid prop-dict attr-dict `:`\n    type($signal_buffers)"
   },
   {
     "name": "xtile.mask",
