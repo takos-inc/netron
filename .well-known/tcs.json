@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "netron",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "ml",
+    "ai",
+    "onnx",
+    "visualizer"
+  ],
+  "suggestedName": "netron",
+  "name": {
+    "ja": "Netron",
+    "en": "Netron"
+  },
+  "description": {
+    "ja": "ONNX・PyTorch・TensorFlow・CoreML・Safetensors・GGUF などのニューラルネットワーク／機械学習モデル構造をブラウザ内で可視化・検査できるビューアーです。",
+    "en": "A browser-based visualizer for inspecting neural network, deep learning, and machine learning models including ONNX, PyTorch, TensorFlow, CoreML, Safetensors, and GGUF."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "source/icon.png"
+}
