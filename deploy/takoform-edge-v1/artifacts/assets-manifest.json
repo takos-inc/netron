@@ -1,0 +1,1036 @@
+{
+  "files": [
+    {
+      "path": "acuity-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/acuity-metadata.json",
+      "sha256": "80491e5476a5c8ef8ebba28ad2ee6b69c6c494216f0a7ee92cfe1c3123fdaf82",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "acuity.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/acuity.js",
+      "sha256": "6ac7979846404aa506d355e874fef559ab3ec75a3d0604d3f40d9cee5b6f1aff",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "armnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/armnn-metadata.json",
+      "sha256": "5b71ccf816b23d335568b9cf134fb0dc786f9eba947e7d147fc108487345112e",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "armnn-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/armnn-schema.js",
+      "sha256": "ef6d82272718401948b63c684f383eeff6dc74b013c134592f5585ad2d80d5b6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "armnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/armnn.js",
+      "sha256": "b036df51949c0c199abbf48a8e980751c10c4708ef4c49d2b83cab8ead0ca535",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "barracuda.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/barracuda.js",
+      "sha256": "96aa0258fa40aa0047e9e0c74c8f36c25815c4a19657f122a3ba6c20e0662210",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "base.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/base.js",
+      "sha256": "a014bb29905d6b6e5437a90aef130503cabae668f87b98eeb9f9060891bb81e5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "bigdl-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/bigdl-metadata.json",
+      "sha256": "4d1b6484c68c78554e206ec2eec07971d79d6c64627ca11014640a8ea8a42013",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "bigdl-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/bigdl-proto.js",
+      "sha256": "fbf3d1ec6e96f0451c8d6167b751c9ab9699833d02e912222fce77aacaae97ce",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "bigdl.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/bigdl.js",
+      "sha256": "cff872406ca1e099419989254a0deb555c6bbe6b3c33c6ccc8557a07f14f8b57",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "browser.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/browser.js",
+      "sha256": "85abe0bd70ba777c6c3e304255486db8ac1b26deeb8109fbd1b580c4ce738008",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "caffe-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe-metadata.json",
+      "sha256": "3df8dd1a4bf4343d02fd14594e5069f3153875b3bb21a455b09b3081f4ba97e9",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "caffe-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe-proto.js",
+      "sha256": "0a816647e4df48aa9271fc16b5b39a3e878f9bf1be843f490274bcd9be533076",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "caffe.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe.js",
+      "sha256": "5d27e72476df495bc3cd4ca4bdd334237a3349088bf32b6bc44a95610918cb7b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "caffe2-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe2-metadata.json",
+      "sha256": "7e31512379e22ee8c824c8c719ac826939d7627f457a5f7cbf3cae3755d8c5f8",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "caffe2-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe2-proto.js",
+      "sha256": "34d42874327d13f7261d30e8db6f416772054d144a3bbf76dfa121b1a3cf29c7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "caffe2.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/caffe2.js",
+      "sha256": "d69dfedc3f894ceaaab789f12bbc13ea365f35d2249713a982ec83c16238dd4a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "catboost-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/catboost-schema.js",
+      "sha256": "4f1830441ae0bc48c2c4b82d2336c1f83cc52032cebd5c798fb2c27a0b2b4d9f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "catboost.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/catboost.js",
+      "sha256": "78305da3a84e0575482e40ce10877bd908eeb2e9dc30579da477ecf19999204a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "circle-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/circle-metadata.json",
+      "sha256": "bbd2bd57cf86ed37109a8b4b71f40ab3a0b64a94603523b364424c962f6ed2e8",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "circle-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/circle-schema.js",
+      "sha256": "fc8f53ccfba3585554755c686f86309078cf067f9f1b7a72218dd1040c77ce8e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "circle.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/circle.js",
+      "sha256": "cf70d6b60c8ed6f85f0ad642e156bb015beee907662a996c6d2260fdac6c8a6d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "cntk-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/cntk-metadata.json",
+      "sha256": "82596dff8eea32ba734c4e374cedc84ae8eb84969f33413daa430e57ee2bfb94",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "cntk-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/cntk-proto.js",
+      "sha256": "53c3cd60677a73e2f73d07a645d4079d9fe4dc5796572cef3361e12ef7468b83",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "cntk.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/cntk.js",
+      "sha256": "866343d32db966e37ebe3b7c521adcb70788f5a820fe3dcad5657cccd2cf00b0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "coreml-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/coreml-metadata.json",
+      "sha256": "6abc579e932b84fc2841f19e4ec0acbaaba2fa57f9197722c32f003af250ed16",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "coreml-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/coreml-proto.js",
+      "sha256": "1d51b78326e29a7f92690bc2c37fa4822492b4cb6dd0832ae1f4e3b70617b91b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "coreml.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/coreml.js",
+      "sha256": "a02982a098aaffdd8449beadbaed94c31f4f5680bcaefa713a6995e3091f134e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dagre.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dagre.js",
+      "sha256": "cbd5cd24d786593f01dc138958bbfce44c254bcde7c3724bf85e6bcd7fe2a6e1",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "darknet-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/darknet-metadata.json",
+      "sha256": "96e381a1b83d82dbd4dc5957c9cb1d3167feac4372974d72cdf658bab9d8dc87",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "darknet.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/darknet.js",
+      "sha256": "4a7f86c54585919ea577fd8b789bac0ef8a7dc70108b4d60c8e2682ef8c544c8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dl4j-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dl4j-metadata.json",
+      "sha256": "729bc9af025853ab0fe07beebe69569ef50ff5157dcf669cfdb0004803a26fe3",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "dl4j.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dl4j.js",
+      "sha256": "178e0a72d38e0ce3a6b4e5e248bdd1d63d5724284d67a173a8060397583e515b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dlc-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dlc-metadata.json",
+      "sha256": "4f7c1ad8ff5cf99715428b70a04a7d4ed15e82c6df03716331642bd3630521f2",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "dlc-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dlc-schema.js",
+      "sha256": "179dec14a97cb6545e8f1aea5b235f70cff2afb712c699da93e88a0bc002ab8c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dlc.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dlc.js",
+      "sha256": "a47672c1bd9135ddf9c694c9f5b311c2371da1fcd862992a7912f5d44e7eb207",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dnn-metadata.json",
+      "sha256": "e7ee3c0a145cb83250e5603afdce71398b3ae89dd78ec3d86ebcfb2f21ff77d1",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "dnn-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dnn-proto.js",
+      "sha256": "de472bc360b1210471339aae2d7c1ae3f53ef06bdcb30d49194bfcd31954c94b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dnn.js",
+      "sha256": "49fded1abd5a958679fff8701a6ea296bd122532ef4df1f6cb8ef2d3daa5f559",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "dot.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/dot.js",
+      "sha256": "80a0e53a51292acce0a8e318f278f747426fd5af1597cbb64ec2c01b2b4c40b0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "espdl-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/espdl-metadata.json",
+      "sha256": "35b32307e52aadc0dd5a5f28f8f0622971170565e166f12a18b48c7f79207646",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "espdl-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/espdl-schema.js",
+      "sha256": "c6bd863a29bba22027128cdcd9a49f1c305a946baed61a60a1d49e52b5961d76",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "espdl.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/espdl.js",
+      "sha256": "050854556072bd00bb9d5ad9256a98b734b2ae88c9013dce32aacbcb0b0a5d9d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "espresso-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/espresso-metadata.json",
+      "sha256": "c138e96536cd620909dd192c8067be1730171c3fadcfdd4311e7ad43eda83c94",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "espresso.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/espresso.js",
+      "sha256": "97e2897d0e6b3312ad470ba0c5f9207ef4cf995ed6dfb5be59c4f6b099d25381",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "executorch-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/executorch-schema.js",
+      "sha256": "1bfda83a82a8d0fb0dfeace4898c4cc6bad1beb3a4b65373acd26b6a7ae6edb7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "executorch.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/executorch.js",
+      "sha256": "350a78afb4744d8382c8867ba54463fe99ce75b5a70768cc019582e40ceacaec",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/favicon.ico",
+      "sha256": "a3786b234e0a55f22676b828f5472cd5fdbbb4c3d58c2889cc6a208de47ca478",
+      "mediaType": "image/x-icon"
+    },
+    {
+      "path": "flatbuffers.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/flatbuffers.js",
+      "sha256": "7319461aa030e23ecd9e8153097ab08bf45e00fbaf4b4916969d6bc90be4ec2c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "flax.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/flax.js",
+      "sha256": "616a77618adf0d7e828b77ca6ad2a869656c4c47e20f7d1685de1dc1bc76dbb1",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "flexbuffers.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/flexbuffers.js",
+      "sha256": "db9873e55821c52d8e9d61626a1c8621f4667b0638158005d3bfe773808ff30d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "flux-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/flux-metadata.json",
+      "sha256": "94aeb2d1f95b0496a43379e486d9aaa8fb6e26b3780f69fda4cfe4d0c3c34747",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "flux.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/flux.js",
+      "sha256": "5217bbf12f2c335ab9f59960785a507c1a080706fc42ef1f54bc664c23abf99c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "gguf-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/gguf-metadata.json",
+      "sha256": "a771ccb41aa37eb1c45d6bbc5c3d5f25194d35907d6e5deafe4330814be1517d",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "gguf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/gguf.js",
+      "sha256": "a8648e987be0c0a9fbae62984cfacd80f8e8fad3b99e918eb51ba432f7dab1dc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "grapher.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/grapher.css",
+      "sha256": "2c476b141d09096e5f750dc13553904a7b85b594221e4b8dc62cfddeec294d96",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "grapher.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/grapher.js",
+      "sha256": "85889dc54bc7dc0aee2f7da49685a602e3f50aab0ffdeb54468629394abeff77",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "hailo-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/hailo-metadata.json",
+      "sha256": "98f18e3c40ec9a3c7f96eb8b2935703229b4404582ddc0d0b5ce59472387bfdf",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "hailo.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/hailo.js",
+      "sha256": "0f66f92688748c3fbea3cad6226358fc9da0697550e05fb1e6665b181790e955",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "hdf5.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/hdf5.js",
+      "sha256": "27779e5bb2d381d662f239c2ce41e3076f0feec79bb238295db70bbd05400c03",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "hickle.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/hickle.js",
+      "sha256": "7ac3b11d61e603bbe4f84f86fef0949c87e3f547c957a38296732167b977469f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "icon.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/icon.png",
+      "sha256": "f0f657ed7ebeb0b060a27c904c67a55fad02ebad71dd8675dde20672e5d07077",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "imgdnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/imgdnn.js",
+      "sha256": "348f169bc15f5c8937cbd2fcee90b5820514936fc5ac3faa3afe54372abd7e40",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "d9f2b8c575ea8069f2dc239d5e87d351523285c1e77e02e67cb68fd9e58eda55",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "index.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/index.js",
+      "sha256": "76c05055ee2042986d6e289728675c375b06ea38bc3c250287c75819f9c91b67",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "jax-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/jax-schema.js",
+      "sha256": "428606c46e3ac49b3446422330dd13f75cf0cf1e8ad1dcd0a07a2ef5f92c216d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "jax.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/jax.js",
+      "sha256": "7642b9aad5983f4e0ef46b4147cb5bd3740c145ce2111474ade7eb9f7039f07d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "json.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/json.js",
+      "sha256": "a899be44f3f3d3914b694ccc1ea95774a358ab99db6a08a79df44e7b5365f49b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "kann-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/kann-metadata.json",
+      "sha256": "92d864e44d6fe2bc4b0990a23aef9e671ba6e9aceab140fcc96f43b2528e82f8",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "kann-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/kann-schema.js",
+      "sha256": "83b5f20cda20f84820f57dcea09c775e1a47e53dec26a7b296f583fc8affcdf0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "kann.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/kann.js",
+      "sha256": "7cadb6750ab06250dee9923592e45a0af2e9767763c8e95c60096881db385f96",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "keras-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/keras-metadata.json",
+      "sha256": "e2e11e16c6fea716aa10f87e6b797cd06e198151f70122344dea00e99d85b561",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "keras-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/keras-proto.js",
+      "sha256": "e3bf7af910eb103a1dfdce29e436b239b5b244249cd31478296ed2bd0006567b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "keras.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/keras.js",
+      "sha256": "ff56b8f2a5450e03eb8dc908042e8f3f6a335d3ccc0036f208e53540a207b82a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "kmodel.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/kmodel.js",
+      "sha256": "71739e31aac58c067bdb8899a35fec39ad298ae96f1fa6034046ccb9703bf83b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "lasagne-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/lasagne-metadata.json",
+      "sha256": "500cb9aba0e78c95846affd5a3e1be3a7730bc756ecad3654d2b690c9f0c0765",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "lasagne.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/lasagne.js",
+      "sha256": "eab6fa25b42390020a79b838db854c310908b4d54bab27ba4a775827a74be131",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "lightgbm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/lightgbm.js",
+      "sha256": "3027e9781921eebff27fc827db5f335c8d647fe93758ee8181574a846775f808",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "litertlm-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/litertlm-proto.js",
+      "sha256": "f61d58b77f28605c5706be05f525eb7fa0fcf3d762c0ab5080d53f7f2d68960e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "litertlm-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/litertlm-schema.js",
+      "sha256": "342a805422421c3ee51d0a27267a8b95d7b8066ba51017edcee00df541d82077",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "litertlm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/litertlm.js",
+      "sha256": "4d6fa7344eb756b5931ff89e2da0881904ca416151cc9a66dd45cf52e618725c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mediapipe.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mediapipe.js",
+      "sha256": "44347b39fbd218dbdf554dbe8528974c753de72a7abcd2521c79c806be6928dd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "megengine-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/megengine-metadata.json",
+      "sha256": "a55b342d4c36febba13f073aff4291a6d54cb661ab6344254af1fb13e353c6cb",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "megengine-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/megengine-schema.js",
+      "sha256": "b10cbd29d770f3036a820ef73bb797e27499ff67c8ed770cb604f445c3d7750b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "megengine.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/megengine.js",
+      "sha256": "74b3a1c349de200d49305d62c4e2fd750dc44aedee0251e893423f71780a02d4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "message.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/message.js",
+      "sha256": "bc1fb0e45ebe3b74b900e320ad0cbcdfd0d88f61a3f08e7a77818748500d837c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mindir-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mindir-metadata.json",
+      "sha256": "3c641c26b3325defe5c98753f692d5803eee9d21628a01c6e59454f0c7493858",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mindir-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mindir-proto.js",
+      "sha256": "f107f446b94ec0adc82687e161a055f45ec89d2a70251c27cc437db51732e57c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mindir.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mindir.js",
+      "sha256": "5e1621afd5fedc075b61aad9bf6cd124ffd5c36b79f7fdc27e57cf82f98e7cdb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mlir-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mlir-metadata.json",
+      "sha256": "c1d9a6cde19ce21d852c1abab021dca623286bbdd0a3918381abb7e6961d5df4",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mlir.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mlir.js",
+      "sha256": "08ae1eb14dedfaf633415049800dda5f7756565a653fa0c5089ad5d4e3de8c7a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mlnet-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mlnet-metadata.json",
+      "sha256": "cbfa724a7636d9762ac6f4d574b484bc32df0fbe81d1465e077b99890a78772b",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mlnet.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mlnet.js",
+      "sha256": "cf6418ad1f0d70c24a6bc3a0257988d25933e8878ccf456ae6e5f74c981b0614",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mnn-metadata.json",
+      "sha256": "e05cffeb71ff5288f75b65ecc79d2eef66d33ac81d69ff48e9d4266ebb4f0a66",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mnn-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mnn-schema.js",
+      "sha256": "da57d82b8fc701a21d85a3f25063dbc6cf9d89074136f83d9183d1392c33f6cf",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mnn.js",
+      "sha256": "6beff12adda636069de6ec4a13908cedca82733130e77f1632b07d5f62789133",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mslite-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mslite-metadata.json",
+      "sha256": "ca767e4f8611030c61aa00f726dc666fa51349ff2a0951122e8f606babbc180a",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mslite-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mslite-schema.js",
+      "sha256": "50d4967af83a997edab2aae1941d928e94b54c794788209b60ca753014b33699",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mslite.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mslite.js",
+      "sha256": "59a941959f14079e4798a38bbf7363c61520b8727099ce1755e9d955a6b08893",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "mxnet-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mxnet-metadata.json",
+      "sha256": "7addab84a0c0003353c473ec7bd8af239111cc263e995377bad4a5b970af16eb",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "mxnet.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/mxnet.js",
+      "sha256": "5361496639309e38ed68fafeca5accb06c62b24a6e0e63ad89f59f46be29dba3",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "ncnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/ncnn-metadata.json",
+      "sha256": "83e3cbd58ad20e6d6a1091497f140293ffded7446c9cbc365884156a22ecc013",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "ncnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/ncnn.js",
+      "sha256": "6297c2b6d18529ff4d3f9fe529e94688e3fb340c5864b7821c1ad731eefe411f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "nnabla-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/nnabla-metadata.json",
+      "sha256": "2960b743bd1baebeb5289cae8a4922ebc56868720f25eac4ec5eb25ef803d37d",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "nnabla-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/nnabla-proto.js",
+      "sha256": "5486dc5673dc6932a6f682798ca8ce61eb33d889f578722548926fb4b0d9d27a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "nnabla.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/nnabla.js",
+      "sha256": "e31da0751972b3fa7b7a7db201a76bfbc3fd9fc4c48a2bc2c7f8d8446d0e02f6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "nnc.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/nnc.js",
+      "sha256": "12da19afa52efba4b897bfd13c419f940e0c69ba5434587494605f93bb08207b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "nnef.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/nnef.js",
+      "sha256": "4576f51151ed58ef22ccd8c6af1cd23f3bfbd1ea3cb33c6d38061a0e4079d00e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "numpy.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/numpy.js",
+      "sha256": "880de6d399f3a9c74c2ee50409454e52776abe04b45fc18fbf06a99a6eaa48c4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "om-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/om-metadata.json",
+      "sha256": "dc0fb5242792bacc85dcb701d5b7944c24e382fd1d7f642dbf4c17db19d074cb",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "om-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/om-proto.js",
+      "sha256": "93dbbfd96a3192f8d3ad34e52c952dd39a9740871e243ac96f09508f8e5799f8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "om.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/om.js",
+      "sha256": "64de58cfc19831fe649e66dd6fef3cd4d3cad2dc36af5ecc3fb022f9ba068346",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "onednn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onednn-metadata.json",
+      "sha256": "15135ac4d11117049aeb29d86b20dabeda19b5b5454ee734aa1914708711876b",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "onednn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onednn.js",
+      "sha256": "9803062b36753f8ba9dd4d4bfadd4d875474aedc1f6ea30f98711f363c6db1f7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "onnx-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onnx-metadata.json",
+      "sha256": "cffb4e3cef73b1c6566b886566f9cdd39b0fa27be28fb9bd8c536aa176701dc0",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "onnx-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onnx-proto.js",
+      "sha256": "7e8993540ebc6d27129b3e0cd6a124573a473baac465ffeff82991bf2db7b3cb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "onnx-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onnx-schema.js",
+      "sha256": "64362388df35affff67fcd3ef00db3be0b3aaf1529578e8e6e8b701cd6a2c48a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "onnx.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/onnx.js",
+      "sha256": "8885d2e0a68522de1674842de9854b44581beaeabc706bdcc57ba0e5320e3c11",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "openvino-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/openvino-metadata.json",
+      "sha256": "9913e9622102bcbbba2d9d361529fc82eb206d781f0d92e73869872d21f4c687",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "openvino.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/openvino.js",
+      "sha256": "64c5e6d18b67bd83615a2fb8d57e20c30d0a49363da86e3dc496c40911dc1361",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "paddle-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/paddle-metadata.json",
+      "sha256": "8b257c8d497b02148e31355c58bac286c06a4b597c8aa19897df4a2d8165f77c",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "paddle-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/paddle-proto.js",
+      "sha256": "10ee87591f16edf7e8d5715d9b698e205fd8d692fb55ceac552e3c1852016d59",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "paddle-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/paddle-schema.js",
+      "sha256": "dafce46bd7ada4acd9cdbdac26d4c093180c672202106d4949c84eac4c86903d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "paddle.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/paddle.js",
+      "sha256": "ea74f2173f504e77dc43fdede0a2b079e6bea0807e71e9e87151a6e065680f2f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "pickle.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/pickle.js",
+      "sha256": "ae16a63d93bcc8b7cb9c849ed0dcf0ffd39513abe9d49f1d8cc920e08a8d2d85",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "protobuf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/protobuf.js",
+      "sha256": "d636cda5fde4c9d6338767d38127f607d3df95f6b6ee67e15cb0e7097112815f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "python.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/python.js",
+      "sha256": "504ab3ada088c4ae0ed7880b1c2a0bcacd9f40316c356108882f7d7fbe824bc8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "pytorch-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/pytorch-metadata.json",
+      "sha256": "4845abecc8d109ab701b00305a53fbb4bea972b444bb450d9fcb02ddebc05816",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "pytorch-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/pytorch-proto.js",
+      "sha256": "57517313c8640eb4f29414464513340e5fa019f28a3e6f389ffed87dd019ce05",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "pytorch-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/pytorch-schema.js",
+      "sha256": "6073e973aef2cb44f424c76331319e27009efc395d51d77f05ab56ad14458d80",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "pytorch.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/pytorch.js",
+      "sha256": "b8a8f8579b84187e0c30309964d0dbf76f6248fb3e9c77d1f4aec5e8c33b3fa2",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "qnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/qnn-metadata.json",
+      "sha256": "d952f8f2258182218dd3abc6ac89e2627f97609f5c7df0e2e5fbf364901c174d",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "qnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/qnn.js",
+      "sha256": "a893354a811c8fc3b72aa7a64eb2fdaba4200f1172d754575a8104ac2cda3a37",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "rknn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/rknn-metadata.json",
+      "sha256": "e49199663c7577510f5f5d03552e1d72a5cdbb6e03dcd90ce31ec2f3259d4b00",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "rknn-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/rknn-schema.js",
+      "sha256": "bbd31aec3e4023a76d9c5f64e68368ca9bdad678c58c8c542413b8445e14632b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "rknn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/rknn.js",
+      "sha256": "7b51abc7d6b4b2d98c34123fa1f293b194582b3f42eee189d7c5d176916b2c78",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "safetensors.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/safetensors.js",
+      "sha256": "d99398f962131c5297cfd10d704e89a6dfb45a701021704941510873ad092601",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "sentencepiece-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/sentencepiece-proto.js",
+      "sha256": "34aaac46e4d1838948407fc8bc5b57295284a5697f2a826751e71c593a481a44",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "sentencepiece.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/sentencepiece.js",
+      "sha256": "cc2d11c658233b7245513e7e1806ec65212d766118f9b692c696a7087cad31af",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "sklearn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/sklearn-metadata.json",
+      "sha256": "2a86091232d75fe13ae701997719facf063e32285b6b0d0654289b50570b8df5",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "sklearn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/sklearn.js",
+      "sha256": "b195dea749916ae1c4ee053c951cb7e38081ebbe5b9ff655703167c9b832d623",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tar.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tar.js",
+      "sha256": "3a69a69f7cc97d20b3bda7ee1806af8acd82cf6b8412cf38f0928d214c9044e7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tengine-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tengine-metadata.json",
+      "sha256": "571e501f0f499490f860414b5fb18351c6ed24733e417379ae9fde5ce31a7b1a",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tengine.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tengine.js",
+      "sha256": "8db3995de2a4b149212076c0b146a8b9f124d5e2f95f61399940612346da1e46",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tensorrt.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tensorrt.js",
+      "sha256": "4cb4aa35dcd029494be1b831b01e7e652b947f164a987a89a61ea4de8b869810",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "text.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/text.js",
+      "sha256": "6cafc56a279199f73d01a86370f7fb9144ef5a456fa4aaca0b575ac9cb0cce6d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tf-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tf-metadata.json",
+      "sha256": "e8034c91b0e1cbf302be9906282cc60712a957cfec23724a888d0eb68df99106",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tf-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tf-proto.js",
+      "sha256": "cec8b37df9aec71e62ea181199f4999fcce846b3608825d0177d9e2b20bfc446",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tf.js",
+      "sha256": "f937ea654a669e942dc57687bf6967866bc140e891b408e0cbaf7df3fcaa5e60",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tflite-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tflite-metadata.json",
+      "sha256": "27f0264786033ba0415ca2ae83c74e8a1c3e286336e11d5fd2fd4e4b87ad291d",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tflite-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tflite-schema.js",
+      "sha256": "78c4f3ef9a486f7dd4b122fcf2891174adbbcb4c5fcba991ea8e8681ef109587",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tflite.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tflite.js",
+      "sha256": "4f7226254815e31f50bffee5ddb005cb855c71384a9ef71f9c1ffd3fdfea46df",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tnn-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tnn-metadata.json",
+      "sha256": "9ccbd292335097958e58af739bee75815d9aefbf0f195e594e8ca78f6495b5e8",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tnn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tnn.js",
+      "sha256": "4028554236fa9d36ca91332c12e60d4c942267817450e18a9e5c0e8ea0c99ad5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "torch-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/torch-metadata.json",
+      "sha256": "71699a59a0ef428a72fee54339342f781e08c1ed3ab43183eda1f118d96b8bc2",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "torch.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/torch.js",
+      "sha256": "c9e4dac184cb6a0e67c7c736f657cd5992c669e99a968619e96291248d183167",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tosa-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tosa-metadata.json",
+      "sha256": "7feaf2d1940ff3b21283559e5b4f72dafcb9dfae569fdc5a555a064331d55f2f",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tosa-schema.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tosa-schema.js",
+      "sha256": "4eb1bae9c54e56fdea4dc686255011e7cd2680212e2b46e9a3f9cad20f6260c6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tosa.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tosa.js",
+      "sha256": "d0fd3abd056df5878d616e7da2e257ae8059c4fc91298feac7dc78d6158ad825",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "transformers.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/transformers.js",
+      "sha256": "61cd3dd0c9442645ce4cc3c79460cc14824830cc60b1d4bede41a897801add10",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "tvm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/tvm.js",
+      "sha256": "3c82abb263867f06cd80eef268b6fbc0e684d75a92c3a1acbd8d34a306fee73e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "uff-metadata.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/uff-metadata.json",
+      "sha256": "91509ed360d929f4a84e0c2a7e3875f2341c226aded4a718920efafd634e6a02",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "uff-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/uff-proto.js",
+      "sha256": "5f10688ef9a22b88fbe1c7dce9f9fd3d56d832145fd09797bd62ab82d6648cdb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "uff.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/uff.js",
+      "sha256": "d2a1a351bb119a33d6111015c428ab9de07c3e8857f493152856f2a1c0f7b633",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "view.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/view.js",
+      "sha256": "9e846e3709bf96102bf37f0f1c6e238c74075d12afc35603be1dfafc51b8e7bc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "weka.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/weka.js",
+      "sha256": "b1bfb49fbebe657ac745f10042a1dbeb0d820a9506b7ed0c7888ffc2527f23c6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "worker.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/worker.js",
+      "sha256": "52434ff241f8e5907a92e376362e5ad5ed99e13320ec1ff9d0d311a310fdaa2a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "xgboost.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/xgboost.js",
+      "sha256": "d5b1023f15f8fbf64d9e7dce55d438f0968d97f37a0ce5c1121f982eede7f967",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "xml.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/xml.js",
+      "sha256": "f3b7787be20d03c8a0bf4ebda641cea128f0e265849fc98f77381746e262cb22",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "xmodel-proto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/xmodel-proto.js",
+      "sha256": "51a1bfb050eed2cf77cc0d895e6f0ea401fc72d434279fc7ddcf44db34cd898b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "xmodel.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/xmodel.js",
+      "sha256": "0a0c72d9a1623a41e3083650c1187532928a196e3c6df266ee77d73de9670be6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "zip.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/netron/64ea2021256abe0916e0f51df9dfff196acdd7cb/deploy/takoform-edge-v1/artifacts/assets/zip.js",
+      "sha256": "06317e931c3c2753bdb856e5206fef36a254938ec2c7b43677f3e7123e4f6b24",
+      "mediaType": "application/javascript"
+    }
+  ]
+}
